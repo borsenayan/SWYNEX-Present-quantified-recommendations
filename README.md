@@ -12,8 +12,8 @@ Rank three margin improvements and estimate their impact. Deliver a decision mem
 
 | Item | File |
 |---|---|
-| Decision memo | `deliverables/decision_memo.docx` (or PDF) |
-| Presentation (7 slides) | `deliverables/presentation.pptx` (or PDF) |
+| Decision memo | `deliverables/decision_memo.pdf`  |
+| Presentation (7 slides) | `deliverables/presentation.pdf`  |
 | Ranked recommendations with assumptions | `output/recommendations_ranked.csv` |
 | Baseline KPIs | `output/baseline_kpis.csv` |
 | Segment margins | `output/segment_margins.csv` |
