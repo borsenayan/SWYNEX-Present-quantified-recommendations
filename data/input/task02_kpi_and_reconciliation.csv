@@ -1,0 +1,13 @@
+metric,value
+rows_read,483
+rows_excluded,0
+valid_rows_used,483
+returned_valid_rows,39
+sold_valid_rows,444
+net_sales_total,699180.0
+cost_total,454517.12
+gross_profit_total,244662.88
+gross_margin_pct,0.349928
+return_rate,0.080745
+reconciles_rows_read_eq_excluded_plus_used,True
+reconciles_month_category_net_sales_eq_total,True

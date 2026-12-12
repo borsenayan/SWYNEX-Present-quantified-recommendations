@@ -1,0 +1,2 @@
+--price-uplift 0.5: exit 2; message found
+--return-reduction 1.5: exit 2; message found

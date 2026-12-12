@@ -1,0 +1,11 @@
+rows read 5; excluded 0; used 5
+1. Cut South returns by 30%: estimated gross profit impact 54.00
+2. Lift 1 weak category and price tier segments to the 31.1% average margin: estimated gross profit impact 12.22
+3. Raise Home prices by 2%: estimated gross profit impact 4.00
+
+
+rank,improvement,decision_supported,observed_basis,assumption,estimated_gp_impact,share_of_current_gp_pct,margin_before_pct,margin_after_pct,downside_case,downside_gp_impact
+1,Cut South returns by 30%,Fund a returns reduction plan for the South region,"South returns hold 180.00 of potential gross profit (1 of 2 orders, 50.0% return rate)",30% of returned orders are kept instead and earn their normal margin,54.0,19.29,31.11,30.93,+27.00 if only half of that reduction is achieved,27.0
+2,Lift 1 weak category and price tier segments to the 31.1% average margin,Review supplier cost and discounts on the weakest segments,1 segments sit below 32% margin: Home at 200 (25.0%),Gap is closed through supplier cost or discount control; net sales do not change,12.22,4.37,31.11,32.47,+6.11 if only half of the gap is closed,6.11
+3,Raise Home prices by 2%,Approve a small price test on the lowest margin category,Home has the lowest margin at 25.0% on net sales of 200,Volume stays the same after the 2% price rise; cost per unit is unchanged,4.0,1.43,31.11,31.42,+2.38 if volume falls 3%; break even at 7.4% volume loss,2.38
+

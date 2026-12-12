@@ -1,0 +1,4 @@
+rows read 0; excluded 0; used 0
+No valid sales rows, so no recommendations were produced.
+
+

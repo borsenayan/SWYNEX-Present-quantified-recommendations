@@ -1,0 +1,4 @@
+2
+
+ERROR: Input file is empty (0 bytes): /home/claude/SWYNEX-Present-quantified-recommendations/validation/test_inputs/synthetic_empty_file.csv
+

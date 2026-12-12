@@ -1,0 +1,6 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+H1,2026-01-05,North,Office,2,100,60,0
+H2,2026-01-06,North,Office,5,100,70,0
+H3,2026-01-07,South,Home,1,200,150,0
+H4,2026-01-08,South,Home,3,200,140,1
+H5,2026-01-09,East,Office,3,100,65,1

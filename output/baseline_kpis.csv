@@ -1,0 +1,10 @@
+metric,value
+rows_read,483
+rows_excluded,0
+valid_rows_used,483
+returned_valid_rows,39
+net_sales,699180.00
+cost,454517.12
+gross_profit,244662.88
+gross_margin_pct,34.99
+simple_sum_of_three_impacts_may_overlap,8814.80
